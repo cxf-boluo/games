@@ -463,7 +463,8 @@ export class UI {
         const lw = this._textW(ctx, lab, fs, "800");
         return { label, lab, lw, lines: wrapLines(ctx, String(val || ""), textW - lw, fs, "600") };
       });
-      let ry = y + (compact ? 44 : 52);
+      // 第一行要躲开左侧生肖印章的圆底，不能只让开姓名基线。
+      let ry = y + (compact ? 62 : 70);
       const maxY = y + cardH - 8;
       for (const row of prepared) {
         if (ry > maxY - lineH * 0.6) break;
@@ -496,8 +497,8 @@ export class UI {
     const compact = H < 760;
     const w = Math.min(W - 32, 344);
     const x = (W - w) / 2;
-    const y = H * (compact ? 0.17 : 0.22);
-    const h = compact ? 296 : 322;
+    const y = H * (compact ? 0.17 : 0.20);
+    const h = compact ? 304 : 342;
     ctx.save();
     ctx.globalAlpha *= alpha;
     const shade = ctx.createLinearGradient(0, 0, 0, H);
@@ -541,7 +542,7 @@ export class UI {
     });
     // 只写心事不够，还要告诉玩家“年兽、灯、牌局”的因果；
     // 两行短句放在三句人物心声之后，收束成第三更的赌注。
-    const ruleY = y + (compact ? 218 : 258);
+    const ruleY = y + (compact ? 218 : 246);
     fillRound(ctx, x + 16, ruleY - 10, w - 32, compact ? 44 : 42, 9, "rgba(165,43,30,0.09)");
     const ruleText = intro.rule || intro.finale || "";
     const ruleLines = wrapLines(ctx, ruleText, w - 48, compact ? 9 : 10.5, "600").slice(0, 2);

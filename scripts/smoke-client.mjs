@@ -663,6 +663,41 @@ function storyLineHas(story, id, key, value) {
   assert.ok(app.fx.bubbleText(1), "受罚表态产生气泡");
   const storyBlame = app.fx.bubbleText(1);
   assert.ok(storyLineHas(story, "laodun", "blame", storyBlame), `老墩甩锅用剧情口吻：${storyBlame}`);
+  // 收尾余韵：甩锅后隔一拍补一句“甩锅后的后果”，让三选一不是点完无痕。
+  // 这里用独立假时钟接管 setTimeout，只验证客户端该定时器回调，不依赖真实等待。
+  // 余韵只在受罚者是 AI 时补（回调按 view.ps 校验），所以先切到 1 号位受罚。
+  app.handleRoom({ ...gameView, rn: 901, ph: "PUNISH_FIRECRACKER", cs: -1, ps: 1, rv: null, reactDelay: -1 });
+  app.storyIntroUntil = 0;
+  app.director.clear("smoke-close");
+  app.fx.bubbles.length = 0;
+  const realSetTimeout = globalThis.setTimeout;
+  const realClearTimeout = globalThis.clearTimeout;
+  let closeTimer = null;
+  globalThis.setTimeout = (fn, ms) => {
+    closeTimer = { fn, ms };
+    return 99;
+  };
+  globalThis.clearTimeout = (handle) => {
+    if (handle === 99) closeTimer = null;
+  };
+  try {
+    app.reactionCloseTimer = 0;
+    app.handleEvent({ k: "react", s: 1, r: "blame" });
+    assert.ok(closeTimer && closeTimer.ms === 1050, "AI 收尾后安排一拍余韵");
+    app.fx.bubbles.length = 0;
+    closeTimer.fn();
+    const closeBubble = app.fx.bubbleText(1);
+    assert.ok(storyLineHas(story, "laodun", "close_blame", closeBubble), `甩锅后补关系余韵：${closeBubble}`);
+  } finally {
+    globalThis.setTimeout = realSetTimeout;
+    globalThis.clearTimeout = realClearTimeout;
+    app.reactionCloseTimer = 0;
+    // 恢复原受罚局面：后面的“被拆穿”用例依赖 view.ps 仍为 -1。
+    app.handleRoom({ ...gameView, rn: 900, ph: "PLAYER_TURN", cs: 0, lp: null });
+    app.storyIntroUntil = 0;
+    app.director.clear("smoke-close");
+    app.fx.bubbles.length = 0;
+  }
   app.handleEvent({ k: "chal", s: 2, ps: 1, ok: 1, cards: [1] });
   assert.ok(storyLineHas(story, "laodun", "caught", app.fx.bubbleText(1)), "老墩被拆穿用剧情口吻");
 
