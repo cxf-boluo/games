@@ -1,0 +1,9 @@
+{
+  "name": "nian-guan-tavern-cocos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "《年关酒馆·十二生肖局》Cocos Creator 3.8 v1 客户端（骨架）",
+  "scripts": {
+    "check:manifest": "node scripts/check-manifest.mjs"
+  }
+}

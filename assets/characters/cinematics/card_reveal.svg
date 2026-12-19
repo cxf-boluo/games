@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="620" viewBox="0 0 1024 620" role="img" aria-label="掀牌打脸 分镜">
+<rect width="1024" height="620" fill="#080505"/>
+<text x="32" y="58" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="900" font-size="36" fill="#F4D7A1">掀牌打脸</text>
+<text x="992" y="58" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" fill="#D2874A">2500 ms · 24 fps · 60 帧</text>
+<g>
+  <rect x="24" y="150" width="320" height="380" rx="18" fill="#140C0A" stroke="#8F4A2A" stroke-width="2"/>
+  <rect x="42" y="170" width="284" height="220" rx="12" fill="#2A1612"/>
+  <circle cx="184" cy="270" r="46" fill="#F1C982" opacity=".22"/>
+  <path d="M74 390 Q184 300 294 390" fill="none" stroke="#F0C886" stroke-width="9" opacity=".6"/>
+  <text x="42" y="424" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" fill="#F2D8A8">throw · 16 帧</text>
+  <foreignObject x="40" y="434" width="288" height="86"><div xmlns="http://www.w3.org/1999/xhtml" style="font:12px PingFang SC,Noto Sans CJK SC,sans-serif;color:#D5BFA3;line-height:1.45">第一人称俯拍桌面，牌从对面飞入</div></foreignObject>
+</g><g>
+  <rect x="360" y="150" width="320" height="380" rx="18" fill="#140C0A" stroke="#8F4A2A" stroke-width="2"/>
+  <rect x="378" y="170" width="284" height="220" rx="12" fill="#C8322B"/>
+  <circle cx="520" cy="270" r="46" fill="#F1C982" opacity=".22"/>
+  <path d="M410 390 Q520 300 630 390" fill="none" stroke="#F0C886" stroke-width="9" opacity=".6"/>
+  <text x="378" y="424" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" fill="#F2D8A8">flip · 20 帧</text>
+  <foreignObject x="376" y="434" width="288" height="86"><div xmlns="http://www.w3.org/1999/xhtml" style="font:12px PingFang SC,Noto Sans CJK SC,sans-serif;color:#D5BFA3;line-height:1.45">镜头缓推至牌面特写，焦点锁定</div></foreignObject>
+</g><g>
+  <rect x="696" y="150" width="320" height="380" rx="18" fill="#140C0A" stroke="#8F4A2A" stroke-width="2"/>
+  <rect x="714" y="170" width="284" height="220" rx="12" fill="#E6B45A"/>
+  <circle cx="856" cy="270" r="46" fill="#F1C982" opacity=".22"/>
+  <path d="M746 390 Q856 300 966 390" fill="none" stroke="#F0C886" stroke-width="9" opacity=".6"/>
+  <text x="714" y="424" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="16" fill="#F2D8A8">stamp · 24 帧</text>
+  <foreignObject x="712" y="434" width="288" height="86"><div xmlns="http://www.w3.org/1999/xhtml" style="font:12px PingFang SC,Noto Sans CJK SC,sans-serif;color:#D5BFA3;line-height:1.45">轻微仰拍至对手表情，聚光锁定</div></foreignObject>
+</g>
+<rect x="24" y="552" width="976" height="44" rx="14" fill="#160D0A" stroke="#6C3A24" stroke-width="1.4"/>
+<text x="42" y="580" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="14" fill="#E4CFAF">声音：纸牌破风 → 翻牌拍击 → 印章落定 → 对手破功音效 → 围观起哄</text>
+</svg>

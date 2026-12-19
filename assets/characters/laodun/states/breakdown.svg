@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="480" viewBox="0 0 384 480" role="img" aria-label="老墩 破功 占位图">
+<defs>
+  <radialGradient id="bgbreakdown" cx="50%" cy="38%" r="72%"><stop offset="0" stop-color="#41221C"/><stop offset="55%" stop-color="#173C3A"/><stop offset="1" stop-color="#090605"/></radialGradient>
+  <linearGradient id="torsobreakdown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8742A"/><stop offset="1" stop-color="#140C0A"/></linearGradient>
+  <filter id="glowbreakdown"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="384" height="480" fill="#080505"/>
+<rect x="10" y="10" width="364" height="460" rx="26" fill="url(#bgbreakdown)" stroke="#7B1E1A" stroke-width="2"/>
+<ellipse cx="196" cy="430" rx="150" ry="28" fill="#000" opacity=".38"/>
+<circle cx="198" cy="252" r="114" fill="#7B1E1A" opacity=".18" filter="url(#glowbreakdown)"/>
+<path d="M74 444 Q92 318 200 302 Q308 318 326 444 Z" fill="url(#torsobreakdown)" stroke="#F1D7A4" stroke-width="3" opacity=".96"/>
+<path d="M138 304 L200 350 L262 304" fill="none" stroke="#7B1E1A" stroke-width="7" stroke-linecap="round"/>
+<path d="M126 138 C98 112 104 70 132 66 C122 92 132 112 150 122 Z" fill="#7B1E1A" stroke="#F1D7A4" stroke-width="3"/>
+<path d="M258 138 C286 112 280 70 252 66 C262 92 252 112 234 122 Z" fill="#7B1E1A" stroke="#F1D7A4" stroke-width="3"/>
+<circle cx="294" cy="300" r="30" fill="#B8742A" stroke="#F1D7A4" stroke-width="5"/><circle cx="294" cy="300" r="18" fill="#7B4A18"/>
+<ellipse cx="200" cy="192" rx="62" ry="72" fill="#B8742A" stroke="#F1D7A4" stroke-width="5"/>
+<path d="M142 174 Q200 130 258 174" fill="none" stroke="#7B1E1A" stroke-width="9" opacity=".8"/>
+<path d="M154 186 L188 210 M188 186 L154 210" stroke="#F1D7A4" stroke-width="5"/><path d="M212 186 L246 210 M246 186 L212 210" stroke="#F1D7A4" stroke-width="5"/><path d="M196 140 l-12 16 M204 136 l4 20 M214 144 l14 12" stroke="#7B1E1A" stroke-width="4"/>
+<ellipse cx="200" cy="242" rx="27" ry="18" fill="#240908" stroke="#F1D7A4" stroke-width="4"/>
+<rect x="22" y="24" width="128" height="38" rx="19" fill="#0B0706" opacity=".82"/>
+<text x="86" y="50" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" fill="#F1D7A4">破功</text>
+<text x="362" y="40" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#7B1E1A">老墩 · 丑牛</text>
+<rect x="22" y="394" width="340" height="58" rx="14" fill="#0A0606" opacity=".78" stroke="#7B1E1A" stroke-width="1.2"/>
+<text x="36" y="418" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#F1D7A4">10 帧 · 单次</text>
+<text x="36" y="438" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" fill="#D8C7AF">从强撑到崩塌的单次序列：僵住→表情裂开→手忙脚乱→认</text>
+</svg>

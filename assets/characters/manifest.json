@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "年关酒馆·十二生肖局",
+  "package": "v1",
+  "generatedAt": "2026-12-19",
+  "copyrightPolicy": {
+    "source": "原创角色与设定；不搬用 ag/games 反编译包内的图片、音频、角色造型与文本",
+    "method": "只借鉴 Liar's Deck 式报牌/抓包/开牌/受罚节奏与第一人称演出方法"
+  },
+  "render": {
+    "engine": "Cocos Creator 3.8.4",
+    "characterOutput": "Blender 预渲染透明序列帧 / 短片段，Cocos 叠加到实时 3D 牌桌",
+    "frameSize": "384x480",
+    "frameFormat": "webp (alpha) / png fallback",
+    "frameFps": 8,
+    "cinematicFormat": "720p mp4/webm + optional png sequence",
+    "recommendedTexelDensity": "2K 主贴图 / 1K 中低配，Base/Normal/Roughness",
+    "wechatBudget": {
+      "mainPackage": "<= 4 MB",
+      "totalPackage": "12-20 MB",
+      "targetFps": 55
+    }
+  },
+  "states": {
+    "idle": {
+      "label": "日常",
+      "frames": 4,
+      "fps": 8,
+      "durationMs": 500,
+      "loop": true,
+      "pose": "重心轻微摇摆，呼吸和眨眼，听别人说话时慢半拍点头",
+      "expression": "放松、带点走神"
+    },
+    "smug": {
+      "label": "得意",
+      "frames": 4,
+      "fps": 8,
+      "durationMs": 500,
+      "loop": true,
+      "pose": "挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意",
+      "expression": "挑眉、半眯眼、压不住的笑"
+    },
+    "nervous": {
+      "label": "紧张",
+      "frames": 4,
+      "fps": 8,
+      "durationMs": 500,
+      "loop": true,
+      "pose": "呼吸变浅、肩膀收紧、手指敲桌或抖腿，末帧锁成僵硬静止",
+      "expression": "睁大眼、冷汗、嘴角发紧"
+    },
+    "breakdown": {
+      "label": "破功",
+      "frames": 10,
+      "fps": 12,
+      "durationMs": 833,
+      "loop": false,
+      "pose": "从强撑到崩塌的单次序列：僵住→表情裂开→手忙脚乱→认栽姿态；必须一眼看出反差",
+      "expression": "前一帧装镇定，3 帧内崩成夸张的慌、笑或恼羞"
+    },
+    "punished": {
+      "label": "受罚",
+      "introFrames": 4,
+      "frames": 4,
+      "fps": 8,
+      "durationMs": 1000,
+      "loop": true,
+      "pose": "4 帧入戏过渡后进入 4 帧循环：端碗/点灯/缩脖子，做喜剧化的受罚姿态",
+      "expression": "闭眼、龇牙、强装镇定或一脸不信"
+    },
+    "celebrate": {
+      "label": "庆祝",
+      "frames": 4,
+      "fps": 8,
+      "durationMs": 500,
+      "loop": true,
+      "pose": "拍手、举杯或仰头笑，幅度夸张但首尾无缝循环",
+      "expression": "眼睛弯成月牙、张口大笑"
+    }
+  },
+  "characters": [
+    {
+      "id": "laodun",
+      "slug": "chou_niu_laodun",
+      "zodiac": "丑牛",
+      "name": "老墩",
+      "role": "守夜更夫",
+      "tagline": "耳背、慢半拍，却总装懂了",
+      "palette": {
+        "surface": "#173C3A",
+        "primary": "#B8742A",
+        "accent": "#7B1E1A",
+        "light": "#F1D7A4"
+      },
+      "paletteNames": [
+        "墨青",
+        "旧铜",
+        "暗红",
+        "暖纸"
+      ],
+      "props": [
+        "铜锣",
+        "更槌",
+        "旧羊皮坎肩"
+      ],
+      "concept": "assets/characters/laodun/concept.svg",
+      "lines": {
+        "turn": [
+          "更夫敲更，天干物燥——几更来着？",
+          "都别急，老墩先来。"
+        ],
+        "play": [
+          "我这牌，比铜锣还响！",
+          "老墩活四十年，还能骗你不成？"
+        ],
+        "caught": [
+          "我、我这是引蛇出洞！",
+          "耳朵背，眼神可没背！"
+        ]
+      },
+      "breakdownCue": "僵住三秒，猛地清嗓子：“我、我这是引蛇出洞。”",
+      "signature": {
+        "id": "gong_strike",
+        "label": "敲锣自吓",
+        "frames": 12,
+        "fps": 12,
+        "durationMs": 1000,
+        "loop": false,
+        "pose": "举起更槌猛敲铜锣，被自己的锣声吓得一哆嗦，随后假装什么都没发生",
+        "pathPattern": "assets/characters/laodun/signature/gong_strike/frame_{index:02d}.webp",
+        "placeholder": "assets/characters/laodun/states/smug.svg"
+      },
+      "states": {
+        "idle": {
+          "label": "日常",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "重心轻微摇摆，呼吸和眨眼，听别人说话时慢半拍点头",
+          "expression": "放松、带点走神",
+          "pathPattern": "assets/characters/laodun/idle/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/idle.svg"
+        },
+        "smug": {
+          "label": "得意",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意",
+          "expression": "挑眉、半眯眼、压不住的笑",
+          "pathPattern": "assets/characters/laodun/smug/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/smug.svg"
+        },
+        "nervous": {
+          "label": "紧张",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "呼吸变浅、肩膀收紧、手指敲桌或抖腿，末帧锁成僵硬静止",
+          "expression": "睁大眼、冷汗、嘴角发紧",
+          "pathPattern": "assets/characters/laodun/nervous/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/nervous.svg"
+        },
+        "breakdown": {
+          "label": "破功",
+          "frames": 10,
+          "fps": 12,
+          "durationMs": 833,
+          "loop": false,
+          "pose": "从强撑到崩塌的单次序列：僵住→表情裂开→手忙脚乱→认栽姿态；必须一眼看出反差",
+          "expression": "前一帧装镇定，3 帧内崩成夸张的慌、笑或恼羞",
+          "pathPattern": "assets/characters/laodun/breakdown/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/breakdown.svg"
+        },
+        "punished": {
+          "label": "受罚",
+          "introFrames": 4,
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 1000,
+          "loop": true,
+          "pose": "4 帧入戏过渡后进入 4 帧循环：端碗/点灯/缩脖子，做喜剧化的受罚姿态",
+          "expression": "闭眼、龇牙、强装镇定或一脸不信",
+          "pathPattern": "assets/characters/laodun/punished/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/punished.svg",
+          "introPathPattern": "assets/characters/laodun/punished/intro_{index:02d}.webp",
+          "loopPathPattern": "assets/characters/laodun/punished/loop_{index:02d}.webp"
+        },
+        "celebrate": {
+          "label": "庆祝",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "拍手、举杯或仰头笑，幅度夸张但首尾无缝循环",
+          "expression": "眼睛弯成月牙、张口大笑",
+          "pathPattern": "assets/characters/laodun/celebrate/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/laodun/states/celebrate.svg"
+        }
+      }
+    },
+    {
+      "id": "huniu",
+      "slug": "yin_hu_huniu",
+      "zodiac": "寅虎",
+      "name": "虎妞",
+      "role": "酒馆老板娘",
+      "tagline": "嗓门最大，其实最护短",
+      "palette": {
+        "surface": "#8C1D1A",
+        "primary": "#161412",
+        "accent": "#D88A2B",
+        "light": "#F2B23E"
+      },
+      "paletteNames": [
+        "朱红",
+        "墨黑",
+        "虎纹橙",
+        "鎏金"
+      ],
+      "props": [
+        "虎纹围裙",
+        "金耳环",
+        "算盘/酒壶"
+      ],
+      "concept": "assets/characters/huniu/concept.svg",
+      "lines": {
+        "turn": [
+          "老娘这桌，规矩最大！",
+          "到我了，都给我看好了。"
+        ],
+        "play": [
+          "老娘出的牌，还能有假？",
+          "这灯可亮着呢，别乱说话！"
+        ],
+        "caught": [
+          "行行行，老娘认栽！",
+          "看什么看？都给我把碗端好！"
+        ]
+      },
+      "breakdownCue": "先叉腰瞪眼，发现瞒不住，立刻假装忙着擦杯子。",
+      "signature": {
+        "id": "hip_table_slam",
+        "label": "叉腰拍桌",
+        "frames": 12,
+        "fps": 12,
+        "durationMs": 1000,
+        "loop": false,
+        "pose": "一手叉腰、一手拍桌大笑，桌面碗筷跳起，随后突然收声瞪人",
+        "pathPattern": "assets/characters/huniu/signature/hip_table_slam/frame_{index:02d}.webp",
+        "placeholder": "assets/characters/huniu/states/smug.svg"
+      },
+      "states": {
+        "idle": {
+          "label": "日常",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "重心轻微摇摆，呼吸和眨眼，听别人说话时慢半拍点头",
+          "expression": "放松、带点走神",
+          "pathPattern": "assets/characters/huniu/idle/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/idle.svg"
+        },
+        "smug": {
+          "label": "得意",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意",
+          "expression": "挑眉、半眯眼、压不住的笑",
+          "pathPattern": "assets/characters/huniu/smug/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/smug.svg"
+        },
+        "nervous": {
+          "label": "紧张",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "呼吸变浅、肩膀收紧、手指敲桌或抖腿，末帧锁成僵硬静止",
+          "expression": "睁大眼、冷汗、嘴角发紧",
+          "pathPattern": "assets/characters/huniu/nervous/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/nervous.svg"
+        },
+        "breakdown": {
+          "label": "破功",
+          "frames": 10,
+          "fps": 12,
+          "durationMs": 833,
+          "loop": false,
+          "pose": "从强撑到崩塌的单次序列：僵住→表情裂开→手忙脚乱→认栽姿态；必须一眼看出反差",
+          "expression": "前一帧装镇定，3 帧内崩成夸张的慌、笑或恼羞",
+          "pathPattern": "assets/characters/huniu/breakdown/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/breakdown.svg"
+        },
+        "punished": {
+          "label": "受罚",
+          "introFrames": 4,
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 1000,
+          "loop": true,
+          "pose": "4 帧入戏过渡后进入 4 帧循环：端碗/点灯/缩脖子，做喜剧化的受罚姿态",
+          "expression": "闭眼、龇牙、强装镇定或一脸不信",
+          "pathPattern": "assets/characters/huniu/punished/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/punished.svg",
+          "introPathPattern": "assets/characters/huniu/punished/intro_{index:02d}.webp",
+          "loopPathPattern": "assets/characters/huniu/punished/loop_{index:02d}.webp"
+        },
+        "celebrate": {
+          "label": "庆祝",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "拍手、举杯或仰头笑，幅度夸张但首尾无缝循环",
+          "expression": "眼睛弯成月牙、张口大笑",
+          "pathPattern": "assets/characters/huniu/celebrate/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/huniu/states/celebrate.svg"
+        }
+      }
+    },
+    {
+      "id": "houqi",
+      "slug": "shen_hou_houqi",
+      "zodiac": "申猴",
+      "name": "猴七",
+      "role": "跑堂杂耍",
+      "tagline": "最爱上蹿下跳，一慌就钻桌底",
+      "palette": {
+        "surface": "#263D62",
+        "primary": "#C52A25",
+        "accent": "#F3E3C3",
+        "light": "#8A5A2B"
+      },
+      "paletteNames": [
+        "靛蓝",
+        "亮红",
+        "米白",
+        "木褐"
+      ],
+      "props": [
+        "托盘",
+        "酒碗",
+        "红腰带",
+        "瓜皮帽"
+      ],
+      "concept": "assets/characters/houqi/concept.svg",
+      "lines": {
+        "turn": [
+          "到猴七啦，接好咯！",
+          "跑堂的，嘴可是最灵的。"
+        ],
+        "play": [
+          "这牌保真，假一赔十碗酒！",
+          "你还别不信，我看见了！"
+        ],
+        "caught": [
+          "我、我在测试你们！",
+          "哎呀，这牌怎么自己翻过来了？"
+        ]
+      },
+      "breakdownCue": "惊叫一声蹦起来，落地后清清嗓子：“没怕，我在测试你们。”",
+      "signature": {
+        "id": "cartwheel_serve",
+        "label": "翻跟头递酒",
+        "frames": 12,
+        "fps": 12,
+        "durationMs": 1000,
+        "loop": false,
+        "pose": "原地翻半个跟头，把托盘稳稳递到桌边，得意地眨眼",
+        "pathPattern": "assets/characters/houqi/signature/cartwheel_serve/frame_{index:02d}.webp",
+        "placeholder": "assets/characters/houqi/states/smug.svg"
+      },
+      "states": {
+        "idle": {
+          "label": "日常",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "重心轻微摇摆，呼吸和眨眼，听别人说话时慢半拍点头",
+          "expression": "放松、带点走神",
+          "pathPattern": "assets/characters/houqi/idle/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/idle.svg"
+        },
+        "smug": {
+          "label": "得意",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意",
+          "expression": "挑眉、半眯眼、压不住的笑",
+          "pathPattern": "assets/characters/houqi/smug/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/smug.svg"
+        },
+        "nervous": {
+          "label": "紧张",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "呼吸变浅、肩膀收紧、手指敲桌或抖腿，末帧锁成僵硬静止",
+          "expression": "睁大眼、冷汗、嘴角发紧",
+          "pathPattern": "assets/characters/houqi/nervous/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/nervous.svg"
+        },
+        "breakdown": {
+          "label": "破功",
+          "frames": 10,
+          "fps": 12,
+          "durationMs": 833,
+          "loop": false,
+          "pose": "从强撑到崩塌的单次序列：僵住→表情裂开→手忙脚乱→认栽姿态；必须一眼看出反差",
+          "expression": "前一帧装镇定，3 帧内崩成夸张的慌、笑或恼羞",
+          "pathPattern": "assets/characters/houqi/breakdown/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/breakdown.svg"
+        },
+        "punished": {
+          "label": "受罚",
+          "introFrames": 4,
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 1000,
+          "loop": true,
+          "pose": "4 帧入戏过渡后进入 4 帧循环：端碗/点灯/缩脖子，做喜剧化的受罚姿态",
+          "expression": "闭眼、龇牙、强装镇定或一脸不信",
+          "pathPattern": "assets/characters/houqi/punished/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/punished.svg",
+          "introPathPattern": "assets/characters/houqi/punished/intro_{index:02d}.webp",
+          "loopPathPattern": "assets/characters/houqi/punished/loop_{index:02d}.webp"
+        },
+        "celebrate": {
+          "label": "庆祝",
+          "frames": 4,
+          "fps": 8,
+          "durationMs": 500,
+          "loop": true,
+          "pose": "拍手、举杯或仰头笑，幅度夸张但首尾无缝循环",
+          "expression": "眼睛弯成月牙、张口大笑",
+          "pathPattern": "assets/characters/houqi/celebrate/frame_{index:02d}.webp",
+          "placeholder": "assets/characters/houqi/states/celebrate.svg"
+        }
+      }
+    }
+  ],
+  "cinematics": [
+    {
+      "id": "table_slam",
+      "label": "拍桌对峙",
+      "durationMs": 2000,
+      "fps": 24,
+      "frames": 48,
+      "segments": [
+        {
+          "name": "pre_swing",
+          "frames": 12,
+          "camera": "中近景，第一人称桌沿，手抬到画面下沿",
+          "action": "手预挥，桌面轻震预热，环境音骤停"
+        },
+        {
+          "name": "slam",
+          "frames": 12,
+          "camera": "镜头轻微下压并震动 1 帧",
+          "action": "手掌落桌，碗筷和酒杯跳起，纸牌滑出半寸"
+        },
+        {
+          "name": "freeze",
+          "frames": 24,
+          "camera": "切回对座中景，聚光扫过两名当事角色",
+          "action": "全体静止 0.6 秒；AI 表情从得意切紧张，再给破功前兆"
+        }
+      ],
+      "sound": [
+        "环境骤停",
+        "重鼓/木桌闷响",
+        "碗筷清脆碰响",
+        "短促心跳"
+      ],
+      "videoPathPattern": "assets/characters/cinematics/table_slam/video/table_slam.{ext}",
+      "placeholder": "assets/characters/cinematics/table_slam.svg"
+    },
+    {
+      "id": "card_reveal",
+      "label": "掀牌打脸",
+      "durationMs": 2500,
+      "fps": 24,
+      "frames": 60,
+      "segments": [
+        {
+          "name": "throw",
+          "frames": 16,
+          "camera": "第一人称俯拍桌面，牌从对面飞入",
+          "action": "三张牌甩到桌面，旋转滑停"
+        },
+        {
+          "name": "flip",
+          "frames": 20,
+          "camera": "镜头缓推至牌面特写，焦点锁定",
+          "action": "逐张翻面，朱红/金色牌面受光，背后暗角加深"
+        },
+        {
+          "name": "stamp",
+          "frames": 24,
+          "camera": "轻微仰拍至对手表情，聚光锁定",
+          "action": "盖下“打脸/全真”印章，对手破功定格，观众起哄"
+        }
+      ],
+      "sound": [
+        "纸牌破风",
+        "翻牌拍击",
+        "印章落定",
+        "对手破功音效",
+        "围观起哄"
+      ],
+      "videoPathPattern": "assets/characters/cinematics/card_reveal/video/card_reveal.{ext}",
+      "placeholder": "assets/characters/cinematics/card_reveal.svg"
+    },
+    {
+      "id": "lamp_punish",
+      "label": "点灯罚特调",
+      "durationMs": 3000,
+      "fps": 24,
+      "frames": 72,
+      "segments": [
+        {
+          "name": "select",
+          "frames": 20,
+          "camera": "俯拍六盏守岁灯，暖光压暗",
+          "action": "灯阵依次亮起，受罚者手悬在其中一盏上方"
+        },
+        {
+          "name": "burn",
+          "frames": 24,
+          "camera": "特写灯芯，景深压浅",
+          "action": "灯焰变绿并抖动，引线/灯芯燃烧，窗外兽影掠过"
+        },
+        {
+          "name": "reveal",
+          "frames": 28,
+          "camera": "快速甩镜回桌面，烟幕中角色定格",
+          "action": "灯笼爆开/铃响，烟幕涌出，角色端“特调辣饮”喷烟变爆炸头；其余人同步大笑或惊叫"
+        }
+      ],
+      "sound": [
+        "灯阵点亮",
+        "灯芯噼啪",
+        "低鼓心跳",
+        "兽影呼啸",
+        "烟幕爆响",
+        "受罚者咳嗽/尖叫"
+      ],
+      "videoPathPattern": "assets/characters/cinematics/lamp_punish/video/lamp_punish.{ext}",
+      "placeholder": "assets/characters/cinematics/lamp_punish.svg"
+    }
+  ],
+  "remainingZodiac": [
+    "子鼠",
+    "卯兔",
+    "辰龙",
+    "巳蛇",
+    "午马",
+    "未羊",
+    "酉鸡",
+    "戌狗",
+    "亥猪"
+  ],
+  "acceptance": [
+    "三角色 6 态完整、循环无跳帧、透明边缘无黑边",
+    "关掉字幕只看动作可认出角色",
+    "破功 1 秒内出现明显反差",
+    "一局至少出现拍桌、掀牌、点灯 3 个大场面",
+    "三人同屏光照/色温统一，不贴片",
+    "中端机连续 0.5 小时无掉帧、无内存持续上涨"
+  ]
+}

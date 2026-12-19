@@ -1,0 +1,35 @@
+{
+  "project": "nian-guan-tavern",
+  "version": "v1",
+  "tableSize": 4,
+  "characters": [
+    "laodun",
+    "huniu",
+    "houqi"
+  ],
+  "cards": {
+    "1": "福",
+    "2": "禄",
+    "3": "寿",
+    "4": "喜"
+  },
+  "actions": [
+    "slap",
+    "shrug",
+    "fist",
+    "eyeroll",
+    "seeds",
+    "toast",
+    "cough"
+  ],
+  "reactions": [
+    "admit",
+    "blame",
+    "fool"
+  ],
+  "eventFields": [
+    "eid",
+    "at",
+    "dur"
+  ]
+}

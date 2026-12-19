@@ -1,0 +1,136 @@
+{
+  "description": "《年关酒馆·十二生肖局》微信小游戏",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "uglifyFileName": false,
+    "uploadWithSourceMap": false,
+    "enhance": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "localPlugins": false,
+    "condition": false,
+    "compileWorklet": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    },
+    "disableUseStrict": false,
+    "minifyWXML": true,
+    "useCompilerPlugins": false
+  },
+  "compileType": "game",
+  "libVersion": "latest",
+  "appid": "wx655ab5662c287fa5",
+  "projectname": "nianguan-jiuguan",
+  "condition": {
+    "search": {
+      "current": -1,
+      "list": []
+    },
+    "conversation": {
+      "current": -1,
+      "list": []
+    },
+    "game": {
+      "currentL": -1,
+      "list": []
+    },
+    "miniprogram": {
+      "current": -1,
+      "list": []
+    }
+  },
+  "simulatorPluginLibVersion": {},
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "folder",
+        "value": "server"
+      },
+      {
+        "type": "folder",
+        "value": "scripts"
+      },
+      {
+        "type": "file",
+        "value": "README.md"
+      },
+      {
+        "type": "file",
+        "value": ".eslintrc.js"
+      },
+      {
+        "type": "folder",
+        "value": ".git"
+      },
+      {
+        "type": "folder",
+        "value": "assets/characters3d"
+      },
+      {
+        "type": "folder",
+        "value": "cocos-client"
+      },
+      {
+        "type": "folder",
+        "value": "shared"
+      },
+      {
+        "type": "file",
+        "value": "project.config.json"
+      },
+      {
+        "type": "file",
+        "value": "assets/characters/build_placeholders.py"
+      },
+      {
+        "type": "file",
+        "value": "assets/characters/manifest.json"
+      },
+      {
+        "type": "folder",
+        "value": "assets/characters/cinematics"
+      },
+      {
+        "type": "file",
+        "value": "assets/characters/laodun/concept.svg"
+      },
+      {
+        "type": "file",
+        "value": "assets/characters/huniu/concept.svg"
+      },
+      {
+        "type": "file",
+        "value": "assets/characters/houqi/concept.svg"
+      },
+      {
+        "type": "folder",
+        "value": "assets/characters/laodun/states"
+      },
+      {
+        "type": "folder",
+        "value": "assets/characters/huniu/states"
+      },
+      {
+        "type": "folder",
+        "value": "assets/characters/houqi/states"
+      },
+      {
+        "type": "folder",
+        "value": "docs"
+      },
+      {
+        "type": "folder",
+        "value": "assets/voice-old"
+      }
+    ]
+  },
+  "isGameTourist": false,
+  "editorSetting": {}
+}

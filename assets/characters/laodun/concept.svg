@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1040" viewBox="0 0 800 1040" role="img" aria-label="老墩 角色设定卡">
+<defs>
+ <radialGradient id="bglaodun" cx="50%" cy="36%" r="75%"><stop offset="0" stop-color="#4A241A"/><stop offset="55%" stop-color="#173C3A"/><stop offset="1" stop-color="#070504"/></radialGradient>
+ <linearGradient id="bodylaodun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8742A"/><stop offset="1" stop-color="#120B09"/></linearGradient>
+</defs>
+<rect width="800" height="1040" fill="#070504"/>
+<rect x="24" y="24" width="752" height="992" rx="36" fill="url(#bglaodun)" stroke="#7B1E1A" stroke-width="3"/>
+<circle cx="400" cy="490" r="258" fill="#7B1E1A" opacity=".12"/>
+<path d="M142 822 Q188 606 400 584 Q612 606 658 822 Z" fill="url(#bodylaodun)" stroke="#F1D7A4" stroke-width="5"/>
+<path d="M276 592 L400 690 L524 592" fill="none" stroke="#7B1E1A" stroke-width="15" stroke-linecap="round"/>
+<path d="M248 255 C204 214 203 142 254 131 C232 172 243 211 280 229 Z" fill="#7B1E1A" stroke="#F1D7A4" stroke-width="4"/><path d="M404 255 C448 214 449 142 398 131 C420 172 409 211 372 229 Z" fill="#7B1E1A" stroke="#F1D7A4" stroke-width="4"/><circle cx="476" cy="540" r="54" fill="#B8742A" stroke="#F1D7A4" stroke-width="8"/><circle cx="476" cy="540" r="32" fill="#7B4A18"/>
+<ellipse cx="400" cy="372" rx="134" ry="151" fill="#B8742A" stroke="#F1D7A4" stroke-width="9"/>
+<path d="M276 334 Q400 238 524 334" fill="none" stroke="#7B1E1A" stroke-width="18" opacity=".82"/>
+<circle cx="344" cy="372" r="17" fill="#F1D7A4"/><circle cx="456" cy="372" r="17" fill="#F1D7A4"/>
+<path d="M346 450 Q400 492 454 450" fill="none" stroke="#F1D7A4" stroke-width="11" stroke-linecap="round"/>
+<text x="70" y="108" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" fill="#7B1E1A" letter-spacing="4">年关酒馆 · 十二生肖局</text>
+<text x="70" y="190" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="900" font-size="58" fill="#F1D7A4">老墩</text>
+<text x="268" y="184" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" fill="#7B1E1A">丑牛 · 守夜更夫</text>
+<text x="72" y="238" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="24" fill="#E4CEAF">耳背、慢半拍，却总装懂了</text>
+<text x="70" y="862" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" fill="#7B1E1A">六表演态</text>
+<text x="196" y="862" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" fill="#F1D7A4">日常 得意 紧张 破功 受罚 庆祝</text>
+<text x="70" y="1020" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" fill="#BFA88B">道具：铜锣、更槌、旧羊皮坎肩 ｜ 破功：僵住三秒，猛地清嗓子：“我、我这是引蛇出洞。”</text>
+<g><rect x="70" y="902" width="64" height="46" rx="12" fill="#173C3A" stroke="#F2DFC0" stroke-width="1.3"/><text x="102" y="969" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" fill="#E7D5BA">墨青</text></g><g><rect x="158" y="902" width="64" height="46" rx="12" fill="#B8742A" stroke="#F2DFC0" stroke-width="1.3"/><text x="190" y="969" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" fill="#E7D5BA">旧铜</text></g><g><rect x="246" y="902" width="64" height="46" rx="12" fill="#7B1E1A" stroke="#F2DFC0" stroke-width="1.3"/><text x="278" y="969" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" fill="#E7D5BA">暗红</text></g><g><rect x="334" y="902" width="64" height="46" rx="12" fill="#F1D7A4" stroke="#F2DFC0" stroke-width="1.3"/><text x="366" y="969" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" fill="#E7D5BA">暖纸</text></g>
+</svg>

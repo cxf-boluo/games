@@ -1,0 +1,20 @@
+00:00.348  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/laodun/laodun.blend"
+/Users/cxf/work-tern/games/assets/characters3d/scripts/render_animation_frames.py:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  sweat_mat.use_nodes=True
+/Users/cxf/work-tern/games/assets/characters3d/scripts/render_animation_frames.py:72: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  shock_mat.use_nodes=True
+00:01.252  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:01.750  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:02.229  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:02.724  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:03.247  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_04.png'
+00:03.764  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_05.png'
+00:04.221  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_06.png'
+00:04.696  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_07.png'
+00:05.172  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_08.png'
+00:05.650  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_09.png'
+RENDERED laodun breakdown frames=10 -> /Users/cxf/work-tern/games/assets/characters/laodun/breakdown
+CHARACTER_ALL_DONE laodun
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

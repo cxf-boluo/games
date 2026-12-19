@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="480" viewBox="0 0 384 480" role="img" aria-label="猴七 得意 占位图">
+<defs>
+  <radialGradient id="bgsmug" cx="50%" cy="38%" r="72%"><stop offset="0" stop-color="#41221C"/><stop offset="55%" stop-color="#263D62"/><stop offset="1" stop-color="#090605"/></radialGradient>
+  <linearGradient id="torsosmug" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C52A25"/><stop offset="1" stop-color="#140C0A"/></linearGradient>
+  <filter id="glowsmug"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="384" height="480" fill="#080505"/>
+<rect x="10" y="10" width="364" height="460" rx="26" fill="url(#bgsmug)" stroke="#F3E3C3" stroke-width="2"/>
+<ellipse cx="196" cy="430" rx="150" ry="28" fill="#000" opacity=".38"/>
+<circle cx="198" cy="252" r="114" fill="#F3E3C3" opacity=".18" filter="url(#glowsmug)"/>
+<path d="M74 444 Q92 318 200 302 Q308 318 326 444 Z" fill="url(#torsosmug)" stroke="#8A5A2B" stroke-width="3" opacity=".96"/>
+<path d="M138 304 L200 350 L262 304" fill="none" stroke="#F3E3C3" stroke-width="7" stroke-linecap="round"/>
+<circle cx="104" cy="188" r="29" fill="#C52A25" stroke="#8A5A2B" stroke-width="4"/>
+<circle cx="280" cy="188" r="29" fill="#C52A25" stroke="#8A5A2B" stroke-width="4"/>
+<path d="M298 330 C350 300 350 396 302 388 C278 384 284 354 302 364" fill="none" stroke="#F3E3C3" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="200" cy="192" rx="62" ry="72" fill="#C52A25" stroke="#8A5A2B" stroke-width="5"/>
+<path d="M142 174 Q200 130 258 174" fill="none" stroke="#F3E3C3" stroke-width="9" opacity=".8"/>
+<path d="M158 202 Q172 188 186 202" fill="none" stroke="#8A5A2B" stroke-width="5" stroke-linecap="round"/><path d="M214 202 Q228 188 242 202" fill="none" stroke="#8A5A2B" stroke-width="5" stroke-linecap="round"/>
+<path d="M172 236 Q200 270 228 236" fill="none" stroke="#8A5A2B" stroke-width="6" stroke-linecap="round"/>
+<rect x="22" y="24" width="128" height="38" rx="19" fill="#0B0706" opacity=".82"/>
+<text x="86" y="50" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" fill="#8A5A2B">得意</text>
+<text x="362" y="40" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#F3E3C3">猴七 · 申猴</text>
+<rect x="22" y="394" width="340" height="58" rx="14" fill="#0A0606" opacity=".78" stroke="#F3E3C3" stroke-width="1.2"/>
+<text x="36" y="418" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#8A5A2B">4 帧 · 循环</text>
+<text x="36" y="438" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" fill="#D8C7AF">挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意</text>
+</svg>

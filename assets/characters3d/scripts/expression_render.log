@@ -1,0 +1,28 @@
+00:00.423  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/laodun/laodun.blend"
+00:04.661  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_idle_pose.png'
+00:05.681  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_smug_pose.png'
+00:06.105  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_nervous_pose.png'
+00:06.527  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_breakdown_pose.png'
+00:06.957  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_punished_pose.png'
+00:07.385  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/laodun_celebrate_pose.png'
+00:07.389  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/huniu/huniu.blend"
+00:07.896  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_idle_pose.png'
+00:08.326  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_smug_pose.png'
+00:08.762  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_nervous_pose.png'
+00:09.183  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_breakdown_pose.png'
+00:09.601  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_punished_pose.png'
+00:10.021  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/huniu_celebrate_pose.png'
+00:10.025  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/houqi/houqi.blend"
+00:10.528  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_idle_pose.png'
+00:10.976  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_smug_pose.png'
+00:11.387  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_nervous_pose.png'
+00:11.825  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_breakdown_pose.png'
+00:12.256  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_punished_pose.png'
+00:12.684  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/previews/houqi_celebrate_pose.png'
+EXPRESSION_SHEET_DONE laodun 6
+EXPRESSION_SHEET_DONE huniu 6
+EXPRESSION_SHEET_DONE houqi 6
+EXPRESSION_INDEX [{"character": "laodun", "state": "idle", "file": "previews/laodun_idle_pose.png"}, {"character": "laodun", "state": "smug", "file": "previews/laodun_smug_pose.png"}, {"character": "laodun", "state": "nervous", "file": "previews/laodun_nervous_pose.png"}, {"character": "laodun", "state": "breakdown", "file": "previews/laodun_breakdown_pose.png"}, {"character": "laodun", "state": "punished", "file": "previews/laodun_punished_pose.png"}, {"character": "laodun", "state": "celebrate", "file": "previews/laodun_celebrate_pose.png"}, {"character": "huniu", "state": "idle", "file": "previews/huniu_idle_pose.png"}, {"character": "huniu", "state": "smug", "file": "previews/huniu_smug_pose.png"}, {"character": "huniu", "state": "nervous", "file": "previews/huniu_nervous_pose.png"}, {"character": "huniu", "state": "breakdown", "file": "previews/huniu_breakdown_pose.png"}, {"character": "huniu", "state": "punished", "file": "previews/huniu_punished_pose.png"}, {"character": "huniu", "state": "celebrate", "file": "previews/huniu_celebrate_pose.png"}, {"character": "houqi", "state": "idle", "file": "previews/houqi_idle_pose.png"}, {"character": "houqi", "state": "smug", "file": "previews/houqi_smug_pose.png"}, {"character": "houqi", "state": "nervous", "file": "previews/houqi_nervous_pose.png"}, {"character": "houqi", "state": "breakdown", "file": "previews/houqi_breakdown_pose.png"}, {"character": "houqi", "state": "punished", "file": "previews/houqi_punished_pose.png"}, {"character": "houqi", "state": "celebrate", "file": "previews/houqi_celebrate_pose.png"}]
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

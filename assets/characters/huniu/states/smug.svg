@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="480" viewBox="0 0 384 480" role="img" aria-label="虎妞 得意 占位图">
+<defs>
+  <radialGradient id="bgsmug" cx="50%" cy="38%" r="72%"><stop offset="0" stop-color="#41221C"/><stop offset="55%" stop-color="#8C1D1A"/><stop offset="1" stop-color="#090605"/></radialGradient>
+  <linearGradient id="torsosmug" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#161412"/><stop offset="1" stop-color="#140C0A"/></linearGradient>
+  <filter id="glowsmug"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="384" height="480" fill="#080505"/>
+<rect x="10" y="10" width="364" height="460" rx="26" fill="url(#bgsmug)" stroke="#D88A2B" stroke-width="2"/>
+<ellipse cx="196" cy="430" rx="150" ry="28" fill="#000" opacity=".38"/>
+<circle cx="198" cy="252" r="114" fill="#D88A2B" opacity=".18" filter="url(#glowsmug)"/>
+<path d="M74 444 Q92 318 200 302 Q308 318 326 444 Z" fill="url(#torsosmug)" stroke="#F2B23E" stroke-width="3" opacity=".96"/>
+<path d="M138 304 L200 350 L262 304" fill="none" stroke="#D88A2B" stroke-width="7" stroke-linecap="round"/>
+<path d="M118 132 L142 86 L162 126 Z" fill="#D88A2B" stroke="#F2B23E" stroke-width="3"/>
+<path d="M266 132 L242 86 L222 126 Z" fill="#D88A2B" stroke="#F2B23E" stroke-width="3"/>
+<path d="M116 250 Q70 330 118 390" fill="none" stroke="#D88A2B" stroke-width="14" stroke-linecap="round"/>
+<path d="M150 148 L180 170 M254 148 L224 170" stroke="#8C1D1A" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="200" cy="192" rx="62" ry="72" fill="#161412" stroke="#F2B23E" stroke-width="5"/>
+<path d="M142 174 Q200 130 258 174" fill="none" stroke="#D88A2B" stroke-width="9" opacity=".8"/>
+<path d="M158 202 Q172 188 186 202" fill="none" stroke="#F2B23E" stroke-width="5" stroke-linecap="round"/><path d="M214 202 Q228 188 242 202" fill="none" stroke="#F2B23E" stroke-width="5" stroke-linecap="round"/>
+<path d="M172 236 Q200 270 228 236" fill="none" stroke="#F2B23E" stroke-width="6" stroke-linecap="round"/>
+<rect x="22" y="24" width="128" height="38" rx="19" fill="#0B0706" opacity=".82"/>
+<text x="86" y="50" text-anchor="middle" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="21" fill="#F2B23E">得意</text>
+<text x="362" y="40" text-anchor="end" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#D88A2B">虎妞 · 寅虎</text>
+<rect x="22" y="394" width="340" height="58" rx="14" fill="#0A0606" opacity=".78" stroke="#D88A2B" stroke-width="1.2"/>
+<text x="36" y="418" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="13" fill="#F2B23E">4 帧 · 循环</text>
+<text x="36" y="438" font-family="PingFang SC, Noto Sans CJK SC, sans-serif" font-size="12" fill="#D8C7AF">挺胸、抬下巴、抖肩；每个角色用标志性小动作强化得意</text>
+</svg>

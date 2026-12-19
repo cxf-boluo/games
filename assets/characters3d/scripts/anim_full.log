@@ -1,0 +1,171 @@
+00:00.389  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/laodun/laodun.blend"
+00:01.231  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:01.785  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:02.252  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:02.732  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:03.201  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:03.655  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:04.111  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:04.592  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:05.066  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:05.527  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:06.017  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:06.484  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:06.951  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:07.467  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:07.939  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:08.401  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:08.863  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_04.png'
+00:09.345  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_05.png'
+00:09.824  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_06.png'
+00:10.303  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_07.png'
+00:10.792  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_08.png'
+00:11.276  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_09.png'
+00:11.744  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_intro_00.png'
+00:12.199  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_intro_01.png'
+00:12.663  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_intro_02.png'
+00:13.136  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_intro_03.png'
+00:13.598  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_loop_00.png'
+00:14.068  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_loop_01.png'
+00:14.532  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_loop_02.png'
+00:15.003  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_loop_03.png'
+00:15.461  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:15.958  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:16.434  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:16.908  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:17.384  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:17.870  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:18.335  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:18.815  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:19.284  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_04.png'
+00:19.764  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_05.png'
+00:20.231  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_06.png'
+00:20.703  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_07.png'
+00:21.173  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_08.png'
+00:21.650  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_09.png'
+00:22.135  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_10.png'
+00:22.610  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_11.png'
+00:22.644  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/huniu/huniu.blend"
+00:23.196  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:23.676  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:24.147  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:24.624  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:25.117  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:25.624  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:26.086  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:26.572  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:27.039  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:27.501  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:27.970  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:28.425  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:28.897  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:29.366  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:29.848  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:30.323  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:30.807  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_04.png'
+00:31.270  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_05.png'
+00:31.742  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_06.png'
+00:32.224  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_07.png'
+00:32.691  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_08.png'
+00:33.175  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_09.png'
+00:33.648  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_intro_00.png'
+00:34.129  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_intro_01.png'
+00:34.610  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_intro_02.png'
+00:35.086  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_intro_03.png'
+00:35.530  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_loop_00.png'
+00:35.972  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_loop_01.png'
+00:36.441  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_loop_02.png'
+00:36.913  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_loop_03.png'
+00:37.390  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:37.867  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:38.334  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:38.783  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:39.242  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_00.png'
+00:39.710  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_01.png'
+00:40.191  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_02.png'
+00:40.669  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_03.png'
+00:41.135  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_04.png'
+00:41.617  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_05.png'
+00:42.152  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_06.png'
+00:42.635  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_07.png'
+00:43.109  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_08.png'
+00:43.586  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_09.png'
+00:44.071  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_10.png'
+00:44.537  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/huniu_frame_11.png'
+00:44.571  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/houqi/houqi.blend"
+00:45.110  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+00:45.580  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+00:46.039  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+00:46.505  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+00:46.963  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+00:47.422  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+00:47.890  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+00:48.355  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+00:48.825  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+00:49.306  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+00:49.775  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+00:50.223  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+00:50.668  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+00:51.107  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+00:51.569  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+00:52.038  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+00:52.548  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_04.png'
+00:53.034  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_05.png'
+00:53.494  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_06.png'
+00:53.941  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_07.png'
+00:54.393  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_08.png'
+00:54.862  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_09.png'
+00:55.334  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_intro_00.png'
+00:55.809  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_intro_01.png'
+00:56.276  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_intro_02.png'
+00:56.744  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_intro_03.png'
+00:57.206  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_loop_00.png'
+00:57.660  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_loop_01.png'
+00:58.135  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_loop_02.png'
+00:58.605  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_loop_03.png'
+00:59.068  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+00:59.535  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+01:00.002  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+01:00.495  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+01:00.953  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_00.png'
+01:01.462  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_01.png'
+01:01.929  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_02.png'
+01:02.410  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_03.png'
+01:02.885  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_04.png'
+01:03.356  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_05.png'
+01:03.821  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_06.png'
+01:04.281  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_07.png'
+01:04.751  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_08.png'
+01:05.210  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_09.png'
+01:05.648  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_10.png'
+01:06.100  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/houqi_frame_11.png'
+RENDERED laodun idle frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/idle
+RENDERED laodun smug frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/smug
+RENDERED laodun nervous frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/nervous
+RENDERED laodun breakdown frames=10 -> /Users/cxf/work-tern/games/assets/characters/laodun/breakdown
+RENDERED laodun punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/punished
+RENDERED laodun punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/punished
+RENDERED laodun celebrate frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/celebrate
+RENDERED laodun signature frames=12 -> /Users/cxf/work-tern/games/assets/characters/laodun/signature/gong_strike
+CHARACTER_ALL_DONE laodun
+RENDERED huniu idle frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/idle
+RENDERED huniu smug frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/smug
+RENDERED huniu nervous frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/nervous
+RENDERED huniu breakdown frames=10 -> /Users/cxf/work-tern/games/assets/characters/huniu/breakdown
+RENDERED huniu punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/punished
+RENDERED huniu punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/punished
+RENDERED huniu celebrate frames=4 -> /Users/cxf/work-tern/games/assets/characters/huniu/celebrate
+RENDERED huniu signature frames=12 -> /Users/cxf/work-tern/games/assets/characters/huniu/signature/hip_table_slam
+CHARACTER_ALL_DONE huniu
+RENDERED houqi idle frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/idle
+RENDERED houqi smug frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/smug
+RENDERED houqi nervous frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/nervous
+RENDERED houqi breakdown frames=10 -> /Users/cxf/work-tern/games/assets/characters/houqi/breakdown
+RENDERED houqi punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/punished
+RENDERED houqi punished frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/punished
+RENDERED houqi celebrate frames=4 -> /Users/cxf/work-tern/games/assets/characters/houqi/celebrate
+RENDERED houqi signature frames=12 -> /Users/cxf/work-tern/games/assets/characters/houqi/signature/cartwheel_serve
+CHARACTER_ALL_DONE houqi
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

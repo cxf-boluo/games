@@ -1,0 +1,15 @@
+00:00.415  blend            | Read blend: "/Users/cxf/work-tern/games/assets/characters3d/laodun/laodun.blend"
+00:01.198  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:02.011  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:02.475  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:02.947  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+00:03.426  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_00.png'
+00:03.876  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_01.png'
+00:04.337  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_02.png'
+00:04.808  render           | Saved: '/Users/cxf/work-tern/games/assets/characters3d/_tmp_frames/laodun_frame_03.png'
+RENDERED laodun idle frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/idle
+RENDERED laodun smug frames=4 -> /Users/cxf/work-tern/games/assets/characters/laodun/smug
+CHARACTER_ALL_DONE laodun
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit
